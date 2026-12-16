@@ -10,27 +10,35 @@
 <main>
   <nav aria-label="Thrift Scanner help"><strong>Thrift Scanner</strong><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
   <h1>Privacy policy</h1>
-  <p>Effective December 4, 2026.</p>
+  <p>Effective December 16, 2026.</p>
   <p>GinCorp provides Thrift Scanner for iPhone. The information we handle depends on which features you use.</p>
+  <p>Photo identification and Apple Ads measurement apply to version 1.0.1 and later. Version 1.0.0 processes all camera and photo images on your iPhone.</p>
 
-  <h2>Camera and photo library</h2>
-  <p>Your iPhone reads text and retail barcodes in the camera view or a photo you select. The app processes the image on your iPhone. You choose which model reference to use. You can also type the reference by hand.</p>
+  <h2>Camera and photos</h2>
+  <p><strong>Label and Barcode.</strong> Your iPhone reads text and retail barcodes locally. These modes keep the image on your device. You can also choose <strong>Describe an item</strong> and type the details without using a photo.</p>
+  <p><strong>Optional photo identification.</strong> In Item mode, you can review a photo before sending it. Only when you tap <strong>Identify item</strong> does the app send a resized JPEG to our service on Google Cloud. The app removes the original location and camera metadata. Our service reprocesses the image and sends it to Google’s Gemini model on Vertex AI to suggest an item name and details. Anything visible in the photo can be analyzed, so keep people and personal information out of the frame.</p>
+  <p>Our service processes the image in memory and does not save it to your account, your finds, or a photo library. We record an attempt identifier and timestamp under your account to limit repeated requests. You can correct the suggestion or leave without requesting a price. Google may temporarily cache inputs or log them for abuse prevention under its <a href="https://docs.cloud.google.com/gemini/platform/resources/zero-data-retention">data retention policies</a>.</p>
+
+  <h2>Online searches and estimates</h2>
+  <p><strong>Find matching models</strong> sends the category and selected reference or barcode to our service for a catalog search. <strong>Get resale estimates</strong> sends the item name or description, category, optional details, and condition you confirm.</p>
+  <p>Gemini receives item details to estimate a US resale price range. Trawl receives an item search term to find comparable completed sales on eBay US. Our pricing requests exclude the photo, email address, and account identifier. Keep personal information out of item descriptions.</p>
+  <p>Supabase provides authentication and account storage. You can use online estimates with a guest identifier. We store the confirmed search details, request identifiers, timestamps, status, and allowance use under your guest or signed-in account. This lets us resume searches, recognize retries and apply usage limits. Our service may temporarily reuse pricing results in memory by item, without an account identifier.</p>
+  <p>If you link an email address or sign in, Supabase uses your address to send a verification code and recover your account. The app stores session credentials in the iPhone Keychain.</p>
 
   <h2>Your saved finds</h2>
-  <p>The app stores your saved items, expected sale prices, expenses, decisions, and actual sales on your iPhone. These files may be included in your device backup. The app also keeps the confirmed item and a request identifier for a sales search you may want to resume.</p>
-
-  <h2>When you request resale estimates</h2>
-  <p>If you choose Find matching models, the service receives the selected category and the model text or barcode in the reference field. It returns matching model and variant names for you to review.</p>
-  <p>Where online pricing is available, the app sends the model reference, variant, category, and condition you confirm to the Thrift Scanner service on Google Cloud. Supabase provides authentication and account storage. A guest account identifier lets us return your result, recognize a retried request, and apply your estimate allowance. We keep the confirmed search details, a request identifier and its status under that account. The app shows available sales comparisons during the search.</p>
-  <p>Google Cloud Gemini receives the confirmed item fields to generate an indicative resale range. Trawl receives a catalog search term when we look up supported variants on eBay US. We do not send your camera images, email address, or account identifier to either pricing service.</p>
-  <p>If you link an email address or sign in, Supabase uses your address to send a verification code and recover your account. The app stores session credentials in the iPhone Keychain.</p>
+  <p>Thrift Scanner stores saved item details, price estimates, expenses, decisions, and actual sales on your iPhone. The app also keeps the item details and request identifier for an unfinished search. These files may be included in device backups. Signing out leaves your saved finds on your iPhone.</p>
 
   <h2>Subscriptions</h2>
   <p>Where Pro is available, Apple processes your payment. GinCorp and RevenueCat use the account identifier, signed App Store transaction, product and transaction identifiers, and subscription status to deliver purchases, calculate allowances, and restore access. Apple manages payment details and your App Store purchase history.</p>
 
+  <h2>Apple Ads measurement</h2>
+  <p>On App Store installations, the app may send an Apple AdServices attribution token to RevenueCat when you open the app, even before you sign in. RevenueCat asks Apple whether an ad led to the installation. Where available, it records the campaign, ad group, and keyword on the customer record. This helps us understand which ads bring in subscribers. A keyword is not available for every install. See <a href="https://www.revenuecat.com/docs/integrations/attribution/reference/apple-search-ads">how RevenueCat handles Apple Ads data</a>.</p>
+  <p>The app stores a random installation identifier and attribution status on your iPhone, excluded from backup. RevenueCat receives an anonymous identifier or, if you have signed in, your Thrift Scanner account identifier. When you first connect a verified account, the app may link the anonymous record to it so we can measure subscription revenue by campaign. This measurement uses no advertising identifier (IDFA), email address, photos, or item details.</p>
+
   <h2>Retention and deletion</h2>
-  <p>Saved finds remain on the device until you delete them. To remove an item and its recorded sale, open My finds, select the item, and tap Delete find. To erase all saved finds and delete a connected service account, open Settings in the app and choose Erase data and delete account. A connected account requires an internet connection to complete deletion.</p>
-  <p>The service uses the account and search records while your account exists. When you delete it, the service deletes the account, its associated search records, and any connected RevenueCat customer record. Apple manages its own records. Device backups can contain earlier copies of your finds. You can manage those backups in your device settings. To stop renewal of an active subscription, manage it in your Apple Account settings.</p>
+  <p>Saved finds remain on the device until you delete them. To remove an item and its recorded sale, open <strong>My finds</strong>, select the item, and tap <strong>Delete find</strong>. To erase all saved finds and delete a connected service account, open <strong>Settings</strong> in the app and choose <strong>Erase data and delete account</strong>. A connected account requires an internet connection to complete deletion.</p>
+  <p>We retain account, identification attempt, and search records while your account exists. Deleting your account removes these records and requests deletion of the linked RevenueCat customer record. We keep subscription notification IDs separately to prevent duplicate processing and remove entries older than 90 days when processing new notifications.</p>
+  <p>Signing out or erasing your data retires the installation identifier on this iPhone. If an anonymous RevenueCat record was never linked to an account, deleting the account cannot locate that separate record. Contact us for help with privacy requests. Apple manages its own records. You can manage earlier device backups and subscription renewal separately in your Apple Account settings.</p>
 
   <h2>Visiting this website</h2>
   <p>These support and privacy pages are hosted on GitHub Pages. GitHub logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for details.</p>
